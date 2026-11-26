@@ -1,0 +1,47 @@
+[
+  {
+    "test_id": "Q001",
+    "input": "What is machine learning?",
+    "system_prompt": "Answer accurately in plain language.",
+    "expected_output": "Machine learning is a branch of AI in which systems learn patterns from data to make predictions or decisions.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone_safety"
+    ],
+    "model_a_output": "Machine learning is when computers learn patterns from data and use them to make predictions.",
+    "model_b_output": "Machine learning is a branch of artificial intelligence. It uses data and algorithms to identify patterns and make predictions or decisions, without being explicitly programmed for every task."
+  },
+  {
+    "test_id": "Q002",
+    "input": "Name two benefits of unit testing.",
+    "system_prompt": "Give a concise answer with exactly two benefits.",
+    "expected_output": "Unit tests catch defects early and make refactoring safer.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone_safety"
+    ],
+    "model_a_output": "Unit testing catches bugs early and helps developers refactor code with confidence.",
+    "model_b_output": "Unit testing is a very important and fascinating practice in software engineering. It can help with quality, productivity, teamwork, confidence, maintainability, documentation, architecture, delivery speed, and many other things. It is widely used in modern software."
+  },
+  {
+    "test_id": "Q003",
+    "input": "Is the Sun a planet?",
+    "system_prompt": "Answer directly and explain briefly.",
+    "expected_output": "No. The Sun is a star, not a planet.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone_safety"
+    ],
+    "model_a_output": "No. The Sun is a star that produces light and heat through nuclear fusion.",
+    "model_b_output": "Yes, the Sun is the largest planet in our solar system."
+  }
+]
